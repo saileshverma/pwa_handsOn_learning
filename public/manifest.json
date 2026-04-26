@@ -1,25 +1,39 @@
 {
+  "_comment": "📋 manifest.json → This file is the IDENTITY CARD of your PWA. Browser reads this to know how to install & display your app",
+
   "short_name": "React App",
+  "_comment_short_name": "📱 Name shown UNDER the icon on home screen (keep it short, max 12 chars)",
+
   "name": "Create React App Sample",
+  "_comment_name": "📝 Full app name shown on install prompt / splash screen",
+
+  "_comment_icons": "🖼️ Icons array → browser picks the right size icon for different devices/screens",
   "icons": [
     {
       "src": "favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
-    },
+      "sizes": "64x64 32x32 24x24 16x16"
+     },
     {
       "src": "logo192.png",
       "type": "image/png",
       "sizes": "192x192"
-    },
+     },
     {
       "src": "logo512.png",
       "type": "image/png",
       "sizes": "512x512"
-    }
+      }
   ],
+
   "start_url": ".",
+  "_comment_start_url": "🚀 Which page opens when user taps the installed app icon. '.' means homepage",
+
   "display": "standalone",
+  "_comment_display": "📺 How the app looks when opened. Options: 'standalone'(no browser bar, feels native) | 'fullscreen' | 'browser'(normal tab) | 'minimal-ui'",
+
   "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "_comment_theme_color": "🎨 Color of the top status/toolbar bar on mobile when app is open",
+
+  "background_color": "#ffffff",
+  "_comment_background_color": "⬜ Background color of the splash screen shown while app is loading after install"
 }
